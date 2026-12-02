@@ -6,7 +6,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SQLite by default so the project runs with zero setup.
 # For PostgreSQL/PostGIS use e.g. postgresql+psycopg2://saferoute:saferoute@localhost:5432/saferoute
-DATABASE_URL = os.getenv("DATABASE_URL", f"sqlite:///{BASE_DIR / 'saferoute.db'}")
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:////tmp/saferoute.db")
 
 UPLOAD_DIR = Path("/tmp/uploads")
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
