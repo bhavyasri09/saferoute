@@ -1,5 +1,5 @@
 export const API_BASE_URL = (
-  import.meta.env.VITE_API_URL || 'https://backend-steel-five-40.vercel.app'
+  import.meta.env.VITE_API_URL || 'https://saferoute-ruby-phi.vercel.app'
 ).replace(/\/+$/, '');
 
 export function mediaUrl(path) {
