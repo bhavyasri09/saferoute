@@ -1,5 +1,12 @@
+export const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || 'https://backend-steel-five-40.vercel.app'
+).replace(/\/+$/, '');
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+export function mediaUrl(path) {
+  if (!path) return '';
+  if (path.startsWith('http://') || path.startsWith('https://')) return path;
+  return `${API_BASE_URL}${path.startsWith('/') ? path : `/${path}`}`;
+}
 
 async function j(res) {
   if (!res.ok) {
