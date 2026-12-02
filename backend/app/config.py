@@ -8,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # For PostgreSQL/PostGIS use e.g. postgresql+psycopg2://saferoute:saferoute@localhost:5432/saferoute
 DATABASE_URL = os.getenv("DATABASE_URL", f"sqlite:///{BASE_DIR / 'saferoute.db'}")
 
-UPLOAD_DIR = Path(os.getenv("UPLOAD_DIR", BASE_DIR / "uploads"))
+UPLOAD_DIR = Path("/tmp/uploads")
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
 # Optional YOLO weights trained on road-damage classes (pothole, broken_footpath, ...).
